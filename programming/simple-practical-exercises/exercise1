@@ -1,0 +1,15 @@
+//Calculate net price of the shirt
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    double originalPrice, discountedPrice, netPrice;
+    cout << "Input price of shirt: RM";
+    cin >> originalPrice;
+    discountedPrice = originalPrice * 0.15;
+    netPrice = originalPrice - discountedPrice;
+    cout << "Net price: RM" << netPrice;
+
+    return 0;
+}
