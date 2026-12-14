@@ -32,6 +32,5 @@ It focuses on understanding database concepts, relational database management, S
 
 ---
 
-**Category:** Database Management  
-**Programme:** Diploma in Information Technology (Information Security)
+**Category:** Database Fundamentals
 
