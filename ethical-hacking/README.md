@@ -21,6 +21,8 @@ It focuses on understanding common security vulnerabilities, network reconnaissa
 
 - Kali Linux
 - Nmap
+- SSH
+- Telnet
 - Metasploit Framework
 - John the Ripper
 - Medusa
