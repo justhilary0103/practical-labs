@@ -67,39 +67,35 @@ It serves as a collection of my practical learning experiences across various ar
 - File sharing and access management
 - Server configuration and administration
 
+## Repository Structure
+
+```text
+practical-labs/
+│
+├── cloud-computing/
+├── database/
+├── ethical-hacking/
+├── information-security/
+├── malware-analysis/
+├── network/
+├── programming/
+├── server-administration/
+│
+└── README.md
+```
+
 ## Tools & Technologies
 
-### Networking & Ethical Hacking
-- Wireshark
-- Nmap
-- Cisco Packet Tracer
-- Kali Linux
-- Metasploitable 2
-- Metasploit Framework
-- John the Ripper
-- Hydra
-- Medusa
+Some of the tools and technologies explored throughout these practical sessions include:
 
-### Malware Analysis
-- PEStudio
-- Detect It Easy (DIE)
-- BinText
-- VirusTotal
-- Process Monitor (Procmon)
-- Regshot
-- Ghidra
-
-### System Administration
-- Ubuntu Linux
-- Windows Server
-
-### Information Security & Cryptography
-- CrypTool 2
-- Mailvelope
-- DVWA
-
-### Cloud Computing
-- AWS Skill Builder
+- **Ethical Hacking:** Kali Linux, Metasploitable 2, Metasploit Framework, Nmap, John the Ripper, Medusa
+- **Malware Analysis:** PEStudio, Detect It Easy (DIE), BinText, VirusTotal, Process Monitor (Procmon), Regshot, Ghidra
+- **Network Analysis:** Cisco Packet Tracer
+- **Information Security:** CrypTool 2, Mailvelope, Wireshark, Nmap, DVWA
+- **System Administration:** Ubuntu Linux, Windows Server
+- **Programming:** C++
+- **Database Fundamentals:** MySQL, Microsoft Access
+- **Cloud Computing:** AWS Skill Builder
 
 ## Repository Purpose
 
