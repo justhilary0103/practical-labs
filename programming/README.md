@@ -1,48 +1,36 @@
-
-# Programming
+# C++ Programming
 
 ## Overview
 
-This folder contains programming exercises, practical assignments, and coding activities completed throughout my Diploma in Information Technology.
+This folder contains C++ practical lab exercises completed during Semester 2 of my Diploma in Information Technology.
 
-It focuses on developing programming fundamentals, logical thinking, problem-solving abilities, and understanding different programming languages and development concepts.
+It documents my learning experience in C++ programming, focusing on fundamental programming concepts, logical thinking, and basic problem-solving through hands-on exercises.
 
 ## Topics Covered
 
 - Programming fundamentals
 - Variables and data types
-- Conditional statements
-- Loops and iteration
-- Functions and methods
-- Arrays and data structures
-- Object-Oriented Programming (OOP)
-- File handling
-- Exception handling
-- Basic application development
-
-## Programming Languages & Technologies
-
-- Python
-- C++
-- Java
-- HTML
-- CSS
-- JavaScript
+- Input and output operations
+- Arithmetic operators
+- Selection statements
+- Repetition statements (loops)
+- Arrays
+- Functions
+- Basic mathematical calculations
 
 ## Development Tools
 
-- Visual Studio Code
-- Thonny
+- Dev-C++
 
 ## Learning Objectives
 
-- Develop programming and problem-solving skills.
-- Understand fundamental programming concepts.
-- Practise writing structured and reusable code.
-- Explore different programming languages.
-- Apply programming knowledge through practical exercises and assignments.
+- Understand fundamental C++ programming concepts.
+- Practise implementing selection and repetition statements.
+- Develop logical thinking and problem-solving skills.
+- Apply programming concepts through practical exercises.
+- Gain hands-on experience in writing and debugging C++ programs.
 
 ---
 
-**Category:** Programming & Software Development  
-**Programme:** Diploma in Information Technology (Information Security)
+**Category:** Programming  
+**Language:** C++  
