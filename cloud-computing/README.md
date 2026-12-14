@@ -1,36 +1,37 @@
-
 # Cloud Computing
 
 ## Overview
 
-This folder contains practical exercises related to cloud computing, focusing on cloud technologies, infrastructure, services, and deployment concepts.
+This folder contains practical cloud computing exercises completed through AWS Skill Builder as part of my Diploma in Information Technology.
 
-It documents my understanding of cloud computing fundamentals and hands-on learning activities using cloud-based platforms.
+The exercises provide hands-on experience with Amazon Web Services (AWS), focusing on Virtual Private Cloud (VPC) connectivity and Amazon EC2 instances.
 
-## Topics Covered
+## Practical Labs
 
-- Introduction to cloud computing
-- Cloud service models (IaaS, PaaS, SaaS)
-- Cloud deployment models
-- Cloud infrastructure and architecture
-- Cloud storage and computing services
-- Cloud security fundamentals
-- Practical cloud exercises
+### 1. Connecting VPCs
+- Exploring Virtual Private Cloud (VPC) connectivity.
+- Understanding communication between separate VPCs.
+- Practising cloud network connectivity using AWS.
 
-## Tools & Platforms
+### 2. Amazon EC2
+- Introduction to Amazon Elastic Compute Cloud (EC2).
+- Exploring virtual server instances in AWS.
+- Practising basic EC2 instance configuration and management.
+
+## Tools & Platform
 
 - AWS Skill Builder
 
-
 ## Learning Objectives
 
-- Understand fundamental cloud computing concepts.
-- Explore different cloud service and deployment models.
-- Gain practical exposure to cloud platforms and services.
-- Understand basic cloud infrastructure and security concepts.
+- Gain hands-on experience with AWS cloud services.
+- Understand basic cloud networking and VPC connectivity.
+- Explore virtual server instances using Amazon EC2.
+- Develop familiarity with AWS cloud infrastructure.
 
 ---
 
 **Category:** Cloud Computing  
-
-
+**Platform:** AWS Skill Builder  
+**Programme:** Diploma in Information Technology (Information Security)  
+**Institution:** Politeknik Ungku Omar
