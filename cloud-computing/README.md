@@ -31,7 +31,5 @@ The exercises provide hands-on experience with Amazon Web Services (AWS), focusi
 
 ---
 
-**Category:** Cloud Computing  
-**Platform:** AWS Skill Builder  
-**Programme:** Diploma in Information Technology (Information Security)  
-**Institution:** Politeknik Ungku Omar
+**Category:** Cloud Computing    
+
