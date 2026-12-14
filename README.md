@@ -99,15 +99,18 @@ Some of the tools and technologies explored throughout these practical sessions 
 
 ## Repository Purpose
 
-- Document hands-on technical experience.
+- Apply theoretical knowledge through practical implementation.
+- Gain  hands-on technical experience using industry-relevant tools and technologies.
 - Maintain practical lab exercises and reports for future reference.
 - Strengthen technical knowledge through practical implementation.
 - Build a portfolio demonstrating my learning progress in my academic.
 
 ## Disclaimer
 
-The materials in this repository are intended for educational purposes and personal learning. Security testing activities should only be performed in authorised lab environments.
+All materials in this repository are intended for educational and personal learning purposes. Security testing and penetration testing activities should only be conducted in authorised environments.
 
 ---
 
 **Author:** Hilary Teh  
+**Programme:** Diploma in Information Technology (Information Security)  
+**Institution:** Politeknik Ungku Omar
